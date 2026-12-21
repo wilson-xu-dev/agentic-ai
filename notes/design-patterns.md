@@ -1,10 +1,10 @@
 ---
-title: "Agentic Design Patterns: A Hands-On Guide to Building Intelligent Systems"
-author: "Antonio Gulli"
+title: "Agentic Design Patterns"
+source: "Agentic Design Patterns: A Hands-On Guide to Building Intelligent Systems — Antonio Gulli"
 status: in-progress
 ---
 
-> Companion code examples: [Agentic Design Patterns — Code Examples](./agentic-design-patterns-code-examples.md)
+> Runnable code examples: [examples/](../examples/)
 
 ## Core Thesis
 We are moving beyond building models that can simply process information to creating intelligent systems that can reason, plan, and act to achieve complex goals with ambiguous tasks.
@@ -272,8 +272,8 @@ Example: interpreting an image that contains a picture with embedded text, label
     Prompt 3: Interpret the gathered information using a table to determine the required output.
 ```
 
-#### Code Example
-See the LangChain (LCEL) implementation in [Chapter 1: Prompt Chaining — Code Examples](./agentic-design-patterns-code-examples.md#chapter-1-prompt-chaining).
+#### Runnable Code Example
+- LangChain (LCEL): [examples/01_prompt_chaining/langchain_lcel.py](../examples/01_prompt_chaining/langchain_lcel.py)
 
 #### References
 1. LangChain Documentation on LCEL:
@@ -288,3 +288,4 @@ https://platform.openai.com/docs/guides/gpt/prompting
 https://cloud.google.com/discover/what-is-prompt-engineering?hl=en
 7. Vertex Prompt Optimizer
 https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/prompt-optimizer
+
